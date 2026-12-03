@@ -1,0 +1,6 @@
+2026-12-03 17:23:00,062 WARNING Row 6 skipped - bad or missing value ({'order_id': '5', 'customer': 'Bob', 'quantity': 'abc', 'price': '20.00'}): invalid literal for int() with base 10: 'abc'
+2026-12-03 17:23:00,062 WARNING Row 7 skipped - quantity and price must be positive: {'order_id': '6', 'customer': 'Dave', 'quantity': '-2', 'price': '10.00'}
+2026-12-03 17:23:00,062 WARNING Row 8 skipped - quantity and price must be positive: {'order_id': '7', 'customer': 'Eve', 'quantity': '0', 'price': '5.00'}
+2026-12-03 17:23:00,062 WARNING Row 9 skipped - customer name is empty: {'order_id': '8', 'customer': '', 'quantity': '2', 'price': '10.00'}
+2026-12-03 17:23:00,062 INFO Rows read: 10 | valid: 6 | skipped: 4
+2026-12-03 17:23:00,062 INFO Report written to report.txt

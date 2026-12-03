@@ -1,0 +1,4 @@
+Alice: 970.50
+Bob: 600.00
+Charlie: 1350.00
+Frank: 499.95
